@@ -2,7 +2,7 @@
 
 Aqui eu irei compartilhar meus conhecimentos em testes de software.
 
-Toda minha jornada foi realizada com base no Livro SWEBOK Guide v3.0 no curso em Testes de Software na Universidade de Brasília
+Toda minha jornada foi realizada com base no Livro SWEBOK Guide v4.0 no curso em Testes de Software na Universidade de Brasília
 
 ## Conceito de Testes de software
 
